@@ -1,0 +1,13 @@
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\Converter.exe
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\file.ico
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\Converter.dll
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\Converter.deps.json
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\Converter.runtimeconfig.json
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\Converter.pdb
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\ClosedXML.dll
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\ClosedXML.Parser.dll
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\DocumentFormat.OpenXml.dll
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\ExcelNumberFormat.dll
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\RBush.dll
+C:\Users\Doctus.DBS\FileMergeAppFixed\Converter\publish\SixLabors.Fonts.dll
